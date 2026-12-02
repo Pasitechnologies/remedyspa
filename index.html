@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remedy Spa Kampala | Luxury Wellness at Onomo Hotel</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #0d0b0a;
+      color: #f5f0eb;
+      line-height: 1.6;
+    }
+    h1, h2, h3, .serif {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    a { text-decoration: none; color: inherit; }
+    .glow-gold {
+      box-shadow: 0 0 32px rgba(212, 175, 55, 0.28);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 18px;
+      padding: 28px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(245, 197, 66, 0.65);
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(13, 11, 10, 0.92);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+      padding: 16px 24px;
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      font-size: 1.4rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #f3d078;
+    }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: #d6ccc2;
+    }
+    .btn-gold {
+      display: inline-block;
+      padding: 13px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #f3d078, #c5962c);
+      color: #14100c;
+      font-weight: 700;
+      font-size: 0.94rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-outline {
+      display: inline-block;
+      padding: 13px 28px;
+      border-radius: 999px;
+      background: rgba(13, 11, 10, 0.55);
+      border: 1px solid rgba(243, 208, 120, 0.5);
+      color: #f5f0eb;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+    .hero-wrapper {
+      position: relative;
+      text-align: center;
+      padding: 118px 24px 104px;
+      background-color: #0d0b0a;
+      background-image:
+        linear-gradient(180deg, rgba(13, 11, 10, 0.68) 0%, rgba(13, 11, 10, 0.82) 65%, #0d0b0a 100%),
+        radial-gradient(circle at center, rgba(212, 175, 55, 0.18), transparent 70%),
+        url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+    }
+    .hero-content {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(13, 11, 10, 0.72);
+      border: 1px solid rgba(243, 208, 120, 0.4);
+      color: #f3d078;
+      font-size: 0.75rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+    .hero-content h1 {
+      font-size: clamp(2.4rem, 5vw, 4.1rem);
+      line-height: 1.15;
+      margin-bottom: 20px;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.75);
+    }
+    .hero-content h1 span {
+      color: #f3d078;
+      font-style: italic;
+    }
+    .hero-content p {
+      color: #e2dad2;
+      font-size: 1.12rem;
+      max-width: 650px;
+      margin: 0 auto 34px;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+    }
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    section.container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 72px 24px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .section-title h2 {
+      font-size: 2.3rem;
+      color: #f3d078;
+      margin-bottom: 8px;
+    }
+    .section-title p { color: #a89f96; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #f3d078;
+    }
+    .glass-card h3 {
+      font-size: 1.5rem;
+      margin: 8px 0 12px;
+    }
+    .glass-card p {
+      color: #b8aea4;
+      font-size: 0.94rem;
+      margin-bottom: 20px;
+    }
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.92rem;
+    }
+    .price { color: #f3d078; font-weight: 700; }
+    .booking-box {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    form.grid-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    input, select {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #171311;
+      border: 1px solid #332a24;
+      color: #f5f0eb;
+      font-size: 0.95rem;
+    }
+    input:focus, select:focus {
+      outline: none;
+      border-color: #f3d078;
+    }
+    .full-span { grid-column: 1 / -1; }
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+      padding: 40px 24px;
+      color: #9e958c;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero-wrapper { padding: 88px 20px 76px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="brand serif">REMEDY SPA</a>
+      <div class="nav-links">
+        <a href="#treatments">Treatments</a>
+        <a href="#vouchers">Gift Vouchers</a>
+        <a href="#book">Direct Booking</a>
+      </div>
+      <a href="#book" class="btn-gold glow-gold">Book Direct</a>
+    </div>
+  </nav>
+
+  <header class="hero-wrapper">
+    <div class="hero-content">
+      <span class="badge">1st Floor, Onomo Hotel • Akii Bua Rd, Nakasero</span>
+      <h1>Restore Your Balance in <span>Pure Serenity</span></h1>
+      <p>Bespoke massage therapies, radiance facials, and holistic body rituals crafted for Kampala’s discerning guests—book directly with zero third-party fees.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn-gold glow-gold">Reserve Your Session</a>
+        <a href="#treatments" class="btn-outline">View Spa Menu</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="treatments" class="container">
+    <div class="section-title">
+      <h2>Signature Spa Treatments</h2>
+      <p>Tailored therapies performed by certified wellness specialists</p>
+    </div>
+    <div class="grid-3">
+      <div class="glass-card">
+        <span class="tag">60 / 90 Mins</span>
+        <h3>Deep Tissue &amp; Swedish</h3>
+        <p>Release deep muscular tension and restore circulation with warm aromatic essential oils.</p>
+        <div class="card-footer">
+          <span class="price">From UGX 150,000</span>
+          <a href="#book">Select →</a>
+        </div>
+      </div>
+      <div class="glass-card">
+        <span class="tag">60 Mins</span>
+        <h3>Radiance Glow Facial</h3>
+        <p>Deep pore cleansing, gentle botanical exfoliation, and intense hydration for luminous skin.</p>
+        <div class="card-footer">
+          <span class="price">From UGX 140,000</span>
+          <a href="#book">Select →</a>
+        </div>
+      </div>
+      <div class="glass-card" id="vouchers">
+        <span class="tag">120 Mins • Couple / Gift</span>
+        <h3>Sanctuary Couples Ritual</h3>
+        <p>Full-body exfoliating scrub, side-by-side aromatherapy massage, and herbal infusions.</p>
+        <div class="card-footer">
+          <span class="price">From UGX 350,000</span>
+          <a href="#book">Select →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="container">
+    <div class="glass-card booking-box glow-gold">
+      <div class="section-title" style="margin-bottom: 12px;">
+        <h2>Direct Appointment &amp; Gift Vouchers</h2>
+        <p>Instant WhatsApp confirmation • Pay at spa or via MTN MoMo / Airtel Money / Card</p>
+      </div>
+      <form id="spaForm" class="grid-form">
+        <input type="text" id="spaName" required placeholder="Your Full Name" />
+        <input type="tel" id="spaPhone" required placeholder="Phone / WhatsApp Number" />
+        <select id="spaService">
+          <option>Deep Tissue / Swedish Massage</option>
+          <option>Radiance Glow Facial</option>
+          <option>Sanctuary Couples Ritual</option>
+          <option>Purchase Digital Spa Gift Voucher</option>
+        </select>
+        <input type="date" id="spaDate" required />
+        <button type="submit" class="btn-gold full-span">Confirm Booking via WhatsApp Concierge</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p style="color:#f3d078; font-weight:700; margin-bottom:6px;">Remedy Spa Kampala</p>
+    <p>Plot 18A Akii Bua Road, 1st Floor Onomo Hotel, Nakasero • Tel: +256 707 487448 / +256 763 812288</p>
+  </footer>
+
+  <script>
+    document.getElementById('spaForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('spaName').value;
+      const service = document.getElementById('spaService').value;
+      const date = document.getElementById('spaDate').value;
+      const text = encodeURIComponent("Hello Remedy Spa! My name is " + name + ". I would like to book: " + service + " on " + date + ".");
+      window.open("https://wa.me/256707487448?text=" + text, "_blank");
+    });
+  </script>
+</body>
+</html>
